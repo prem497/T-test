@@ -1,0 +1,10 @@
+s.no,ssc_p,hsc_p,degree_p,etest_pass,mba_p,salary,gender,ssc_b,hsc_b,hsc_s,degree_t,workex,specialisation,status
+1.0,67.0,91.0,58.0,55.0,58.8,270000.0,M,Others,Others,Commerce,Sci&Tech,No,Mkt&HR,Placed
+2.0,79.33,78.33,77.48,86.5,66.28,200000.0,M,Central,Others,Science,Sci&Tech,Yes,Mkt&Fin,Placed
+3.0,65.0,68.0,64.0,75.0,57.8,250000.0,M,Central,Central,Arts,Comm&Mgmt,No,Mkt&Fin,Placed
+4.0,56.0,52.0,52.0,66.0,59.43,0.0,M,Central,Central,Science,Sci&Tech,No,Mkt&HR,Not Placed
+5.0,85.8,73.6,73.3,96.8,55.5,425000.0,M,Central,Central,Commerce,Comm&Mgmt,No,Mkt&Fin,Placed
+6.0,90.0,75.0,75.0,97.0,57.0,425000.0,F,Central,Central,science,Comm&Mgmt,No,Mkt&Fin,Placed
+7.0,92.0,72.0,76.0,98.0,58.0,425000.0,F,Central,Central,Commerce,Comm&Mgmt,No,Mkt&Fin,Placed
+8.0,95.0,74.0,77.0,99.0,59.0,425000.0,M,Central,Central,computer,Comm&Mgmt,No,Mkt&Fin,Placed
+9.0,97.0,77.0,78.0,100.0,60.0,425000.0,F,Central,Central,Commerce,Comm&Mgmt,No,Mkt&Fin,Placed
